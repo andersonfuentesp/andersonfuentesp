@@ -1,5 +1,5 @@
 <h1 align="center">Anderson Fuentes Pinedo</h1>
-<p align="center"><b>Senior Backend Developer</b> · Java &amp; Spring Boot · Cloud &amp; Enterprise Automation</p>
+<p align="center"><b>Senior Backend Developer</b> · Microservices · Cloud &amp; Enterprise Automation</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/andersonfuentes/">
@@ -17,9 +17,9 @@
 
 ## About
 
-Systems Engineer (Summa Cum Laude) with 5+ years designing and shipping **backend systems, microservice architectures, and enterprise automation** across banking, insurance, tax, and telecom.
+Systems Engineer with 5+ years designing and shipping **backend systems, microservice architectures, and enterprise automation** across banking, insurance, tax, and telecom.
 
-I work end to end: from **Spring Boot / Golang / .NET** services and **REST & event-driven APIs** to the **cloud (Azure · AWS)**, CI/CD, and the **RPA and Power Platform** layers that connect legacy enterprise systems. My focus is building solutions that hold up in production — scalable, observable, and maintainable.
+I work end to end: from **backend services and REST &amp; event-driven APIs** to the **cloud (Azure · AWS)**, CI/CD, and the **RPA and Power Platform** layers that connect legacy enterprise systems. My focus is building solutions that hold up in production — scalable, observable, and maintainable.
 
 Currently working as a **Senior Backend Developer** in the financial/insurance sector.
 
@@ -79,21 +79,13 @@ Currently working as a **Senior Backend Developer** in the financial/insurance s
 
 ---
 
-## Credentials
+## Education &amp; Credentials
 
+- **Systems Engineering — Universidad Autónoma del Perú** · Summa Cum Laude
 - **CIP N.° 373783** — Colegio de Ingenieros del Perú
 - **Microsoft PL-900** — Power Platform Fundamentals
 - **EY Intelligent Automation**
 - **EF SET English — C1 Advanced**
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=andersonfuentesp&count_private=true&show_icons=true&theme=dark" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andersonfuentesp&layout=compact&theme=dark&hide=html" alt="Top Languages" height="165" />
-</p>
 
 ---
 
