@@ -59,19 +59,10 @@ Systems Engineer with **5+ years** designing and shipping **backend platforms, m
 | 🧾 | **Tax Technology & Transformation** · EY Perú (~4 yrs) | RPA, Power Platform, SUNAT integrations, SAP B1, .NET |
 | 📱 | **Fintech & Mobile** · Brightcomms | React Native, Golang, biometric onboarding, GCP |
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=andersonfuentesp&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=2F81F7&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andersonfuentesp&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top languages" />
-</p>
+## 📊 GitHub Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=andersonfuentesp&hide_border=true&background=0D1117&ring=2F81F7&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=30363D" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=andersonfuentesp&bg_color=0D1117&color=C9D1D9&line=2F81F7&point=58A6FF&area=true&hide_border=true" width="100%" alt="Contribution graph" />
 </p>
 
 ## 🎓 Education & Certifications
